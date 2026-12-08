@@ -19,6 +19,7 @@ I also teach. **[The AI Engineering Course](https://zaidsuhail82.github.io/the-a
 
 <p align="center">
   <a href="https://github.com/zaidsuhail82/payment-scam-decision-engine"><img src="assets/card-payments.svg" alt="Payment Scam Decision Engine. Scores UK Faster Payments for scam risk, then lets each one through, warns the customer or holds it for a call." width="49%"></a>
+  <a href="https://github.com/zaidsuhail82/latent-node-hypoglycaemia"><img src="assets/card-glucose.svg" alt="Latent Neural ODEs for Hypoglycaemia. Forecasts glucose up to an hour ahead and warns people with type 1 diabetes before it drops too low." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/enterprise-rag-polygon"><img src="assets/card-rag.svg" alt="Enterprise RAG System built for Polygon Technology. Answers questions from company documents with citations." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/ai-research-agent-platform"><img src="assets/card-agent.svg" alt="AI Research Agent Platform. Agents that find, store and summarise research papers." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/brain-tumor-detection"><img src="assets/card-neuro.svg" alt="NeuroScan AI. Brain MRI classification in the browser." width="49%"></a>
@@ -45,7 +46,7 @@ I also teach. **[The AI Engineering Course](https://zaidsuhail82.github.io/the-a
 
 ## Research
 
-- **Latent Neural ODEs for predicting hypoglycaemia in type 1 diabetes**, from real-world CGM data. 30-minute forecast error of 21.84 mg/dL, AUROC 0.839, and 98% of predictions in the safe zones (Clarke A and B). A first-author paper from this work is in preparation.
+- **[Latent Neural ODEs for predicting hypoglycaemia in type 1 diabetes](https://github.com/zaidsuhail82/latent-node-hypoglycaemia)**, my MSc dissertation, from real-world CGM data. The most accurate of nine models on the AZT1D cohort: 15.82 mg/dL error at 30 minutes, with 98.2% of forecasts in the clinically safe Clarke zones A and B. A first-author paper from this work is in preparation.
 - **Control-aware path planning for a self-driving car**: plans paths that the car's controller can actually follow.
 - Co-author of a peer-reviewed paper in the *International Journal of Drug Delivery Technology* (2026). [Read it](https://impactfactor.org/PDF/IJDDT/16/IJDDT,Vol16,Issue66s,Article174.pdf)
 
