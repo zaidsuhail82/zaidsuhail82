@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/zaidsuhail"><img src="https://img.shields.io/badge/LINKEDIN-ZAID_SUHAIL-0A66C2?style=for-the-badge&labelColor=000000" alt="Zaid Suhail on LinkedIn"></a>
-  <a href="https://zaidsuhail82.github.io/the-ai-engineering-course/"><img src="https://img.shields.io/badge/THE_AI_ENGINEERING_COURSE-OPEN-F1AB07?style=for-the-badge&labelColor=000000" alt="The AI Engineering Course"></a>
-  <a href="https://www.youtube.com/@scientificallyexplained"><img src="https://img.shields.io/badge/YOUTUBE-SCIENTIFICALLY_EXPLAINED-E1251B?style=for-the-badge&labelColor=000000" alt="Scientifically Explained on YouTube"></a>
+  <a href="https://www.youtube.com/@scientificallyexplained"><img src="assets/btn-youtube.svg" alt="Watch Scientifically Explained on YouTube" height="44"></a>
+  <a href="https://zaidsuhail82.github.io/the-ai-engineering-course/"><img src="assets/btn-course.svg" alt="The AI Engineering Course" height="44"></a>
+  <a href="https://payment-scam-decision-engine.vercel.app"><img src="assets/btn-demo.svg" alt="Live demo of the Payment Scam Decision Engine" height="44"></a>
+  <a href="https://www.linkedin.com/in/zaidsuhail"><img src="assets/btn-linkedin.svg" alt="Zaid Suhail on LinkedIn" height="44"></a>
 </p>
 
 ## Hi, I'm Zaid
