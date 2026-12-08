@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/zaidsuhail"><img src="assets/header.svg" alt="Zaid Suhail, Applied AI Engineer, London. From research to production." width="100%"></a>
+  <a href="https://www.linkedin.com/in/zaidsuhail"><img src="assets/header-v2.svg" alt="Zaid Suhail, Applied AI Engineer, London. From research to production." width="100%"></a>
 </p>
 
 <p align="center">
