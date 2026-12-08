@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/zaidsuhail"><img src="assets/header-v2.svg" alt="Zaid Suhail, Applied AI Engineer, London. From research to production." width="100%"></a>
+  <a href="https://www.linkedin.com/in/zaidsuhail"><img src="assets/header-v3.svg" alt="Zaid Suhail, Applied AI Engineer, London. From research to production." width="100%"></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ I also teach. **[The AI Engineering Course](https://zaidsuhail82.github.io/the-a
 
 <p align="center">
   <a href="https://github.com/zaidsuhail82/payment-scam-decision-engine"><img src="assets/card-payments.svg" alt="Payment Scam Decision Engine. Scores UK Faster Payments for scam risk, then lets each one through, warns the customer or holds it for a call." width="49%"></a>
-  <a href="https://github.com/zaidsuhail82/latent-node-hypoglycaemia"><img src="assets/card-glucose.svg" alt="Latent Neural ODEs for Hypoglycaemia. Forecasts glucose up to an hour ahead and warns people with type 1 diabetes before it drops too low." width="49%"></a>
+  <a href="https://github.com/zaidsuhail82/latent-node-hypoglycaemia"><img src="assets/card-glucose-v2.svg" alt="Latent Neural ODEs for Hypoglycaemia. Forecasts glucose up to an hour ahead and warns people with type 1 diabetes before it drops too low." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/enterprise-rag-polygon"><img src="assets/card-rag.svg" alt="Enterprise RAG System built for Polygon Technology. Answers questions from company documents with citations." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/ai-research-agent-platform"><img src="assets/card-agent.svg" alt="AI Research Agent Platform. Agents that find, store and summarise research papers." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/brain-tumor-detection"><img src="assets/card-neuro.svg" alt="NeuroScan AI. Brain MRI classification in the browser." width="49%"></a>
