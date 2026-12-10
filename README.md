@@ -22,6 +22,7 @@ I also teach. **[The AI Engineering Course](https://zaidsuhail82.github.io/the-a
   <a href="https://github.com/zaidsuhail82/latent-node-hypoglycaemia"><img src="assets/card-glucose-v2.svg" alt="Latent Neural ODEs for Hypoglycaemia. Forecasts glucose up to an hour ahead and warns people with type 1 diabetes before it drops too low." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/enterprise-rag-polygon"><img src="assets/card-rag.svg" alt="Enterprise RAG System built for Polygon Technology. Answers questions from company documents with citations." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/ai-research-agent-platform"><img src="assets/card-agent.svg" alt="AI Research Agent Platform. Agents that find, store and summarise research papers." width="49%"></a>
+  <a href="https://github.com/zaidsuhail82/element-cv"><img src="assets/card-element-cv.svg" alt="Element CV. An Android app and website that builds CVs and checks their ATS score against a job advert, then helps raise it with true fixes only." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/brain-tumor-detection"><img src="assets/card-neuro.svg" alt="NeuroScan AI. Brain MRI classification in the browser." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/the-ai-engineering-course"><img src="assets/card-course.svg" alt="The AI Engineering Course. Build five real AI apps and put each one online." width="49%"></a>
   <a href="https://github.com/zaidsuhail82/Bug-hunter"><img src="assets/card-bugs.svg" alt="Bug Hunters. A browser strategy game for two to four players." width="49%"></a>
@@ -30,6 +31,7 @@ I also teach. **[The AI Engineering Course](https://zaidsuhail82.github.io/the-a
 <p align="center">
   <b>Try them live:</b>
   <a href="https://payment-scam-decision-engine.vercel.app">Payment Scam Decision Engine</a> &nbsp;|&nbsp;
+  <a href="https://zaidsuhail82.github.io/element-cv/">Element CV</a> &nbsp;|&nbsp;
   <a href="https://zaidsuhail82.github.io/brain-tumor-detection/">NeuroScan AI</a> &nbsp;|&nbsp;
   <a href="https://zaidsuhail82.github.io/the-ai-engineering-course/">The AI Engineering Course</a>
 </p>
